@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-collapse: collapse;
+}
+
+.roboto{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body{
+    background-color: rgba(240, 240, 237);
+}
+
+header{
+    background-image: url("../IMG/hobbit_bg.jpg");
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+    border-top-left-radius: 5px;
+    border-top-right-radius: 5px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: block;
+    margin-inline: auto;
+    margin: auto;
+    height: 650px; 
+    width: 100%;
+    color: white;
+    border: 1px solid rgb(255, 255, 255);
+
+     
+}
+
+.info{
+    max-width: 700px;
+    font-size:230%;
+    font-family: "Roboto";
+    margin-inline-start: 600px;
+    
+    display: block;
+    text-align: left;
+    margin-top: 300px;
+}
+
+.tit1{font-weight: 600;}
+
+.pg{
+    vertical-align: middle;
+    font-size: 40%;
+    font-weight: 500;
+    color:rgb(66, 61, 25);
+    padding: 3px 3px ;
+    background-color: rgba(196, 174, 60);
+    border-radius: 14%;
+}
+
+.tit2{
+    font-size: 150%;
+    font-weight: 100;
+}
+
+
+.likes{
+    font-size: 70%;
+    font-weight: 100;
+    padding-left: 50px;
+    margin-top: 30px;
+}
+
+.icon_like{
+    height: 15px;
+}
+
+.cartel{
+    height: 450px;
+    margin-bottom: 60px;
+    box-shadow: 10px 10px 10px rgba(128, 128, 128, 0.733);
+}
+
+.grid_container{
+    display: grid;
+    grid-template-columns: auto 65%;
+    margin-inline: auto;
+    margin: auto;
+    width: 100%;
+    font-family: "Roboto";
+    color: rgba(107, 107, 107, 0.747);
+}
+
+.left{
+    text-align: center;
+    position: relative;
+    top: -300px;
+}
+
+.genero{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:space-around;
+    margin: auto;
+    gap: 10px;
+    width: 35%;
+}
+
+.tag{
+    border-radius: 20px;
+    padding: 3px 10px;
+    background-color: white;
+    font-size: 130%;
+    box-shadow: 2px 2px 2px gray;
+}
+
+.info2{
+    text-align: justify;
+    width: 83%;
+    margin: auto;
+    margin-top: 50px;
+    font-size:140%;
+    line-height: 2;
+}
+
+.read_more{text-decoration: none;}
+
+.avatars{
+    width: 40%;
+    margin-top: 70px;
+    margin-inline-start: 100px;
+}
+.avatar{
+    height: 90px;
+}
+
+.cartel:hover{
+    height: 455px;
+    box-shadow: 7px 7px 7px rgba(128, 128, 128, 0.733)  ;
+}
